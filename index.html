@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BRAKELESS CLUB - Landing Page</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
+  body{background:#0a0a0a;color:#fff;overflow-x:hidden}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:18px 40px;background:#000;position:sticky;top:0;z-index:100}
+  .logo{font-size:24px;font-weight:900;letter-spacing:2px}
+  .logo span{color:#e11d2e}
+  nav ul{display:flex;gap:25px;list-style:none}
+  nav a{color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+  .btn-red{background:#e11d2e;color:#fff;border:none;padding:12px 22px;border-radius:25px;font-weight:800;cursor:pointer}
+  .hero{padding:70px 40px;text-align:center;background:linear-gradient(180deg,#000,#1a1a2e)}
+  .hero h1{font-size:64px;font-weight:900;line-height:0.9}
+  .hero h1 span{color:#e11d2e}.blue{color:#3b82f6}
+  .hero p{margin:20px auto;max-width:650px;color:#ccc;font-size:17px;line-height:1.6}
+  .badge{display:inline-block;background:#7c3aed;padding:7px 16px;border-radius:20px;font-size:13px;font-weight:800;margin-bottom:20px}
+  .hero-btns{display:flex;gap:15px;justify-content:center;margin-top:25px;flex-wrap:wrap}
+  .btn-white{background:#fff;color:#000;border:none;padding:14px 28px;border-radius:25px;font-weight:800;cursor:pointer}
+  .section{padding:50px 40px}
+  .section h2{font-size:32px;margin-bottom:25px;text-align:center}
+  .cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+  .card{background:#fff;color:#000;width:300px;padding:25px;border-radius:18px;text-align:center}
+  .card h3{margin-bottom:10px;font-size:20px}
+  .card p{color:#555;line-height:1.5;font-size:14px;text-align:left}
+  .icon{font-size:38px;margin-bottom:12px}
+  .card.blue{border-top:6px solid #3b82f6}.card.red{border-top:6px solid #e11d2e}.card.purple{border-top:6px solid #7c3aed}
+  .why{background:#fff;color:#000;padding:50px 40px;text-align:center}
+  .why-grid{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:25px}
+  .why-box{width:220px}.why-box p{color:#555;font-size:14px;margin-top:6px;line-height:1.5}
+  .gallery{display:flex;gap:15px;justify-content:center;flex-wrap:wrap}
+  .gallery div{width:280px;height:180px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;text-align:center;padding:10px}
+  .g1{background:#3b82f6}.g2{background:#e11d2e}.g3{background:#7c3aed}.g4{background:#fff;color:#000}
+  .bike-card{background:#fff;color:#000;width:340px;border-radius:15px;overflow:hidden;text-align:left}
+  .bike-card img{width:100%;height:300px;object-fit:cover;display:block;background:#ddd}
+  .bike-card div{padding:18px}.bike-card p{font-size:14px;color:#555;line-height:1.6}
+  .join{padding:50px 40px;text-align:center;background:#f5f5f5;color:#000}
+  .join input{padding:12px;width:300px;max-width:90%;border-radius:8px;border:1px solid #ccc;margin:6px;font-size:15px}
+  footer{background:#000;padding:25px;text-align:center;color:#aaa;font-size:13px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">BRAKE<span>LESS</span> CLUB</div>
+  <ul><li><a href="#">HOME</a></li><li><a href="#about">ABOUT</a></li><li><a href="#bikes">BIKES</a></li><li><a href="#join">JOIN</a></li></ul>
+  <a href="#join"><button class="btn-red">Join The Club</button></a>
+</nav>
+
+<div class="hero">
+  <video autoplay muted loop playsinline preload="auto" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+    <source src="./hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay" style="position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.35);z-index:1;pointer-events:none;"></div>
+  <div class="hero-content" style="position:relative;z-index:2;">
+    <div class="badge">BUTUAN CITY • FIXED GEAR COMMUNITY</div>
+    <h1>BRAKE<span>LESS</span><br><span class="blue">RIDE FREE.</span><br>LIVE BOLD.</h1>
+    <p>We are a community of cyclists in Butuan City who believe that cycling is more than just a sport. It is freedom, discipline, friendship, and a healthy lifestyle.</p>
+    <div class="hero-btns">
+      <a href="#join"><button class="btn-red">Join The Club →</button></a>
+      <a href="#about"><button class="btn-white">Explore Rides</button></a>
+    </div>
+  </div>
+</div>
+
+<div class="section" id="about">
+  <h2>What We Do</h2>
+  <div class="cards">
+    <div class="card blue"><div class="icon">🚴</div><h3>Night Rides</h3><p>Every Friday night, we ride around Butuan City together. It is safe, fun, and open for all levels.</p></div>
+    <div class="card red"><div class="icon">💪</div><h3>Fitness & Health</h3><p>Cycling improves your heart, builds stamina, and reduces stress. We train together and grow stronger together.</p></div>
+    <div class="card purple"><div class="icon">🤝</div><h3>Community</h3><p>No one rides alone. We support beginners, share knowledge, and build real friendships on and off the road.</p></div>
+  </div>
+</div>
+
+<div class="why">
+  <h2>Why Join Brakeless?</h2>
+  <div class="why-grid">
+    <div class="why-box"><b>🚴 Healthy Body</b><p>Stay active and improve your physical fitness through regular cycling.</p></div>
+    <div class="why-box"><b>🧠 Healthy Mind</b><p>Riding helps you relax, clear your mind, and feel more confident.</p></div>
+    <div class="why-box"><b>👥 New Friends</b><p>Meet people who share the same passion and energy as you.</p></div>
+    <div class="why-box"><b>🌍 Eco Friendly</b><p>Less pollution, less traffic. Cycling is good for you and for the environment.</p></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Our Rides</h2>
+  <div class="gallery">
+    <div class="g1">BUTUAN NIGHT RIDE</div>
+    <div class="g2">WEEKEND LONG RIDE</div>
+    <div class="g3">CITY CRUISE</div>
+    <div class="g4">BEGINNER RIDE</div>
+  </div>
+</div>
+
+<div class="section" style="background:#111;">
+  <h2>Fixie Bike Types, Brands & Frame Geometry</h2>
+  <p style="text-align:center;color:#ccc;max-width:700px;margin:0 auto 30px;line-height:1.6;">Choose the right fixie for your riding style.</p>
+  <div class="cards">
+    <div class="card blue"><div class="icon">🚲</div><h3>1. Velodrome</h3><p><b>Best for:</b> Racing, Speed<br><b>Brands:</b> LOOK, Cinelli, Fuji, Aventon<br><b>Geometry:</b> Top Tube 54-57cm, Head Angle 74°-75°, Short & Aggressive</p></div>
+    <div class="card red"><div class="icon">🏙️</div><h3>2. Street</h3><p><b>Best for:</b> Daily Ride, City Cruise, Tricks<br><b>Brands:</b> Manila Animal Jeprox, Pure Fix, State, 6KU<br><b>Geometry:</b> Top Tube 53-56cm, Head Angle 73°, Medium & Comfortable</p></div>
+    <div class="card purple"><div class="icon">📦</div><h3>3. Commuter / Tracklo</h3><p><b>Best for:</b> Work, School, Long Rides<br><b>Brands:</b> Squid, State 4130, Surly, All-City<br><b>Geometry:</b> Top Tube 55-58cm, Head Angle 72°-73°, Long & Stable</p></div>
+  </div>
+</div>
+
+<!-- BIKE CATEGORY WITH YOUR NEW PICS -->
+<div class="section" id="bikes" style="background:#000;">
+  <h2>Bikes By Category</h2>
+  <p style="text-align:center;color:#ccc;max-width:700px;margin:0 auto 30px;line-height:1.6;">Real photos from our own collection.</p>
+  <div style="display:flex;gap:20px;justify-content:center;flex-wrap:wrap;">
+
+    <div class="bike-card">
+      <img src="velodrome.jpg" alt="Velodrome Bike">
+      <div>
+        <h3>1. VELODROME - LOOK</h3>
+        <p><b>Model:</b> LOOK Track Bike<br><b>Best for:</b> Track Racing, Velodrome, Criterium<br><b>Wheels:</b> Disc Wheels<br><b>Geometry:</b> Aggressive, Short Wheelbase, 74°-75° Head Angle<br><b>Feel:</b> Fast, Stiff, Pure Speed</p>
+      </div>
+    </div>
+
+    <div class="bike-card">
+      <img src="street.jpg" alt="Street Bike">
+      <div>
+        <h3>2. STREET - Manila Animal Jeprox Build</h3>
+        <p><b>Model:</b> Street / Track Build<br><b>Best for:</b> Daily Ride, City Cruise, Street Style<br><b>Wheels:</b> Deep Section Rims<br><b>Geometry:</b> Aggressive lines, 73° Head Angle, Medium Wheelbase<br><b>Feel:</b> Balanced, Fun, Head-turner</p>
+      </div>
+    </div>
+
+    <div class="bike-card">
+      <img src="commuter.jpg" alt="Commuter Bike">
+      <div>
+        <h3>3. COMMUTER - Tracklo</h3>
+        <p><b>Model:</b> Tracklo / Commuter Build<br><b>Best for:</b> Commute, School, Work, Long Rides<br><b>Parts:</b> Riser Bar, Wide Tires<br><b>Geometry:</b> Stable, Long Wheelbase, 72°-73° Head Angle<br><b>Feel:</b> Comfortable, Stable, Pang-adlaw-adlaw</p>
+      </div>
+    </div>
+
+  </div>
+  <p style="text-align:center;color:#888;font-size:12px;margin-top:30px;">Photos from our own collection for school project purposes only.</p>
+</div>
+
+<div class="join" id="join">
+  <h2>Join Brakeless Club</h2>
+  <p>Fill out the form below and become part of the club!</p><br>
+  <input type="text" placeholder="Your Full Name"><br>
+  <input type="text" placeholder="Facebook Name"><br>
+  <input type="text" placeholder="Contact Number"><br><br>
+  <button class="btn-red" onclick="alert('Welcome to Brakeless Club! See you on our next night ride!')">Submit Application</button>
+</div>
+
+<footer>BRAKELESS CLUB © 2026 | Butuan City | Ride Free. Live Bold.</footer>
+</body>
+</html>
